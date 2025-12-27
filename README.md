@@ -7,9 +7,9 @@
 curl -X POST http://localhost:8080/api/customers \
   -H "Content-Type: application/json" \
   -d '{
-        "firstName": "John",
-        "lastName": "Doe",
-        "email": "john.doe@example.com",
+        "firstName": "Siddu",
+        "lastName": "Bangaru",
+        "email": "siddrdhabangaru@example.com",
         "phoneNumber": "1234567890"
       }'
 ```
@@ -37,10 +37,10 @@ curl -X GET http://localhost:8080/api/customers/1
 curl -X PUT http://localhost:8080/api/customers/1 \
   -H "Content-Type: application/json" \
   -d '{
-        "firstName": "Jane",
-        "lastName": "Smith",
-        "email": "jane.smith@example.com",
-        "phoneNumber": "9876543210"
+        "firstName": "yash",
+        "lastName": "lanka",
+        "email": "yaswanth.bane@example.com",
+        "phoneNumber": "9012345678"
       }'
 ```
 
